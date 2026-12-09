@@ -162,6 +162,19 @@ h2{font-size:clamp(30px,4vw,44px);font-weight:900;line-height:1.35;margin-bottom
 .order-submit{margin-top:26px;width:100%;justify-content:center;font-size:17px;padding:15px 24px}
 .order-note{text-align:center;color:var(--muted);font-size:13.5px;margin-top:12px}
 
+/* FAQ */
+.faq{max-width:820px;margin-inline:auto;display:grid;gap:14px}
+.faq details{border-radius:var(--r);background:var(--card);border:1px solid var(--line);transition:border-color .25s,background .25s}
+.faq details[open]{border-color:rgba(236,74,147,.4);background:rgba(236,74,147,.05)}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;font-weight:700;font-size:17px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:none;width:32px;height:32px;border-radius:10px;background:rgba(236,74,147,.12);color:var(--pink);display:grid;place-items:center;transition:transform .3s}
+.faq summary i svg{width:16px;height:16px}
+.faq details[open] summary i{transform:rotate(45deg);background:var(--grad);color:#fff}
+.faq summary:focus-visible{outline:2px solid var(--pink);outline-offset:-2px;border-radius:var(--r)}
+.faq .ans{padding:0 24px 22px;color:var(--muted);font-size:15.5px}
+.faq .ans a{color:#ffb6d6;font-weight:700}
+
 /* CONTACT */
 .contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:30px}
 .cards{display:grid;gap:16px}
@@ -424,6 +437,42 @@ footer{border-top:1px solid var(--line);padding:36px 0 100px;color:var(--muted);
       </button>
       <p class="order-note">هيتفتحلك واتساب والرسالة مكتوبة، وانت بس تدوس إرسال. وتقدر تبعت صور أو تصميمك في نفس المحادثة.</p>
     </form>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">أسئلة شائعة</span>
+      <h2>عندك سؤال؟ <span class="grad-text">غالبًا إجابته هنا</span></h2>
+      <p>ولو ملقتهوش، كلّمنا على واتساب وهنرد عليك.</p>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary>إزاي أطلب؟<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></i></summary>
+        <div class="ans">املا <a href="#order">فورم الطلب</a> والطلب هيوصلنا على واتساب، أو كلّمنا على واتساب على طول على <span class="ltr">010 9691 4148</span>، أو تعالى زورنا في المحل.</div>
+      </details>
+      <details>
+        <summary>معنديش تصميم، تقدروا تصمّموا لي؟<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></i></summary>
+        <div class="ans">أكيد. قولّنا فكرتك، وفريقنا هيجهّز التصميم ويعدّل لحد ما يعجبك قبل ما نبدأ تنفيذ.</div>
+      </details>
+      <details>
+        <summary>عندي تصميم جاهز، أبعته إزاي؟<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></i></summary>
+        <div class="ans">ابعته على واتساب أو على الإيميل <b>duggaprint@gmail.com</b>. ويُفضّل يكون بجودة عالية (PDF أو صورة كبيرة) عشان الطباعة تطلع نضيفة.</div>
+      </details>
+      <details>
+        <summary>الأسعار بكام؟<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></i></summary>
+        <div class="ans">السعر بيختلف حسب نوع الشغل والخامة والمقاس والكمية. ابعتلنا تفاصيل طلبك وهنبعتلك السعر بالظبط، وتابع <a href="https://www.facebook.com/duggaprint" target="_blank" rel="noopener">صفحتنا</a> عشان العروض.</div>
+      </details>
+      <details>
+        <summary>الطلب بياخد وقت قد إيه؟<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></i></summary>
+        <div class="ans">على حسب نوع الطلب وحجمه. بنتفق معاك على معاد التسليم من الأول، وبنلتزم بيه.</div>
+      </details>
+      <details>
+        <summary>مكانكم فين؟<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></i></summary>
+        <div class="ans">المنطقة 11، بجوار كلية التجارة والحقوق، مدينة السادات. <a href="#contact">شوف الخريطة</a>.</div>
+      </details>
+    </div>
   </div>
 </section>
 
